@@ -1,0 +1,39 @@
+{
+  "name": "xuezhi-cloud-drive-desktop",
+  "version": "1.0.0",
+  "description": "学智云盘桌面客户端",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build && electron-builder",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "electron-updater": "^6.1.7"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1",
+    "vite-plugin-electron": "^0.28.0",
+    "vite-plugin-electron-renderer": "^0.14.5"
+  },
+  "build": {
+    "appId": "com.xuezhi.clouddrive",
+    "productName": "学智云盘",
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": ["nsis"],
+      "icon": "public/logo.png"
+    },
+    "mac": {
+      "target": ["dmg"],
+      "icon": "public/logo.png"
+    },
+    "linux": {
+      "target": ["AppImage"],
+      "icon": "public/logo.png"
+    }
+  }
+}
